@@ -1,0 +1,109 @@
+# depslib dependency file v1.0
+1776008375 source:c:\users\moslah uddin\documents\cgproject\calm.c
+	<GLUT/glut.h>
+	<GL/glut.h>
+	<math.h>
+	<stdlib.h>
+	<stdio.h>
+	<time.h>
+	"scenes.h"
+
+1776008482 c:\users\moslah uddin\documents\cgproject\scenes.h
+
+1776092258 source:c:\users\moslah uddin\documents\cgproject\happy.c
+	<GLUT/glut.h>
+	<GL/glut.h>
+	<math.h>
+	<stdlib.h>
+	<stdio.h>
+	<time.h>
+	"scenes.h"
+
+1776267210 source:c:\users\moslah uddin\documents\cgproject\main.c
+	<GLUT/glut.h>
+	<GL/glut.h>
+	<stdlib.h>
+	<stdio.h>
+	"scenes.h"
+
+1776093857 source:c:\users\moslah uddin\documents\cgproject\night.c
+	<GLUT/glut.h>
+	<GL/glut.h>
+	<math.h>
+	<stdlib.h>
+	<stdio.h>
+	<time.h>
+	"scenes.h"
+
+1776265909 source:c:\users\moslah uddin\documents\cgproject\sad.c
+	<GLUT/glut.h>
+	<GL/glut.h>
+	<math.h>
+	<stdlib.h>
+	<stdio.h>
+	<time.h>
+	"scenes.h"
+
+1776314407 source:c:\users\moslah uddin\documents\cgproject\stormy.c
+	<GLUT/glut.h>
+	<GL/glut.h>
+	<math.h>
+	<stdlib.h>
+	<stdio.h>
+	<time.h>
+	"scenes.h"
+
+1776008375 source:c:\users\moslah uddin\documents\cgproject( 1337)  emotion driven based scence generator\calm.c
+	<GLUT/glut.h>
+	<GL/glut.h>
+	<math.h>
+	<stdlib.h>
+	<stdio.h>
+	<time.h>
+	"scenes.h"
+
+1776008482 c:\users\moslah uddin\documents\cgproject( 1337)  emotion driven based scence generator\scenes.h
+
+1776092258 source:c:\users\moslah uddin\documents\cgproject( 1337)  emotion driven based scence generator\happy.c
+	<GLUT/glut.h>
+	<GL/glut.h>
+	<math.h>
+	<stdlib.h>
+	<stdio.h>
+	<time.h>
+	"scenes.h"
+
+1776267210 source:c:\users\moslah uddin\documents\cgproject( 1337)  emotion driven based scence generator\main.c
+	<GLUT/glut.h>
+	<GL/glut.h>
+	<stdlib.h>
+	<stdio.h>
+	"scenes.h"
+
+1776093857 source:c:\users\moslah uddin\documents\cgproject( 1337)  emotion driven based scence generator\night.c
+	<GLUT/glut.h>
+	<GL/glut.h>
+	<math.h>
+	<stdlib.h>
+	<stdio.h>
+	<time.h>
+	"scenes.h"
+
+1776265909 source:c:\users\moslah uddin\documents\cgproject( 1337)  emotion driven based scence generator\sad.c
+	<GLUT/glut.h>
+	<GL/glut.h>
+	<math.h>
+	<stdlib.h>
+	<stdio.h>
+	<time.h>
+	"scenes.h"
+
+1776314407 source:c:\users\moslah uddin\documents\cgproject( 1337)  emotion driven based scence generator\stormy.c
+	<GLUT/glut.h>
+	<GL/glut.h>
+	<math.h>
+	<stdlib.h>
+	<stdio.h>
+	<time.h>
+	"scenes.h"
+
